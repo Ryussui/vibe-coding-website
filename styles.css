@@ -5,6 +5,10 @@ h1,h2,h3,.disp{font-family:'Bricolage Grotesque','Figtree',sans-serif;letter-spa
 .t-sun{--ac:#c77700;--soft:#fff1cf}
 .t-mint{--ac:#0b8a69;--soft:#d9f6ec}
 .t-green{--ac:#0a6b3c;--soft:#dcf3e3}
+.t-blue{--ac:#0a66c2;--soft:#dbeafe}
+.t-orange{--ac:#c2410c;--soft:#ffe8d6}
+.t-pink{--ac:#be185d;--soft:#fde2ee}
+.t-cyan{--ac:#0e7490;--soft:#cffafe}
 .panel{display:none}
 .panel.on{display:block;animation:in .35s ease}
 @keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}

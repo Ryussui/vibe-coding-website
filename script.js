@@ -45,6 +45,61 @@ const S = [
       ["✅", "Reviewer", "Checks the work against brand voice, confirms it matches the brief and Big Idea, then signs off."],
       ["🧰", "Claude setup", "Skills hold each role’s instructions. A Project holds the knowledge base. An email trigger or a scheduled task starts the Brief Builder automatically."],
       ["🧑‍⚖️", "You stay in charge", "You approve each stage and save it to the knowledge base. A Creative Score even rated the Instagram options against BBH, Ogilvy and McCann standards."]
+    ] },
+  { k: "t-blue", emoji: "💼", tab: "Cindy’s Session", tag: "Part 5",
+    title: "LinkedIn: Connect & Influence",
+    intro: "Cindy Leong (LinkedIn Marketing Solutions, APAC) showed how to reach B2B buyers who decide in groups, shortlist early and now ask AI before they ask sales. Figures come from her deck and the research it cites.",
+    cards: [
+      ["🌏", "Scale and trust", "1.3B+ members worldwide, 427M+ in APAC and 5.5M in Singapore. 130M+ decision-makers and 100M verified profiles."],
+      ["🎯", "Targeting on first-party data", "Target by job title, seniority, function, company, skills and groups, plus account lists, contact lists and retargeting. Custom segments like CEO networks or high net worth come only through a LinkedIn rep."],
+      ["🧩", "Buying is a group sport", "The average B2B journey runs 10.1 months. Buying groups hold about 6 people in SMBs and 20+ in enterprises. Most buyers aren’t in-market today (the 95:5 rule)."],
+      ["🧱", "Four rules for B2B", "Indecision is the enemy: 40–60% of deals die from it. Sell buyability, not capability. Reach the hidden buyers. Let your customers sell for you."],
+      ["🧑‍💻", "Digital natives are the buyers", "The average buyer group is 39.6 years old and roughly 7 in 10 B2B buyers are Millennials or Gen Z. 93% of them dislike traditional buying cycles and expect ungated content, video and AI transparency."],
+      ["💎", "High-consideration B2C", "75% of members in a July 2025 India study say they share more of their life moments and aspirations. 85% of HNW and UHNW members are senior decision-makers (VP and above)."],
+      ["🤖", "AI is the new first search", "94% of buying groups use LLMs before talking to sales, and 83% of AI-assisted searches end with no click. LinkedIn is the #2 most cited domain across major AI search platforms."],
+      ["📝", "What AI cites", "Long-form articles earn 6.5x the citations of standard posts. Aim for 800–1200 word articles and 200–300 word posts, with clear headings, lists and hard data. 75% of citations come from individuals, and 35% from members with under 10K followers."],
+      ["🔁", "Paid powers the loop", "Paid amplification doesn’t buy citations. It feeds the loop of engagement, LLM indexing, recommendation and more discovery. Boosted organic, Thought Leader Ads, boosted video and article ads all fit."],
+      ["🧾", "Ad formats", "Thought Leader, Single Image, Video, Carousel, Event, Connected TV, Conversation and Message Ads."]
+    ] },
+  { k: "t-orange", emoji: "🦸", tab: "Vitaliy’s Session", tag: "Part 6",
+    title: "Cape.io: Careers and Creative at Scale",
+    intro: "Vitaliy Nechaev (Head of ASEAN, Cape.io) paired a frank talk on careers and starting up with a look at how feed-powered creative scales ads across channels.",
+    cards: [
+      ["🔁", "New rules every 10 years", "Market rules reset about once a decade. His slide: 5 years = 5 jobs = 5x salary."],
+      ["🌏", "Be in Asia while you’re young", "He showed the Professional Services salary table for staying in Singapore. For a 25-year-old it ran from 7,010 SGD (10 points) to 11,014 SGD (20 points) per month."],
+      ["⏳", "Starting up is slow", "His own timeline: first contact in Jun 2027, a 100,000$ PO in Jan 2028, the invoice in Mar 2028 and the cash in Jun 2028. A year from hello to payment."],
+      ["🧭", "Go where competition is thin", "Don’t go where the crowd already is. His picture was one man lounging above a packed cricket field."],
+      ["🤝", "Your network travels with you", "It’s the only asset that follows you from job to job. He asked how many coffee meetings, dinners and flights you’re willing to invest."],
+      ["🧱", "One platform, five steps", "Plan the campaign, build interactive templates, hyper-personalise the offer (geo, pricing, seats), publish to Meta, TikTok, Google and X, then monitor and A/B test."],
+      ["⚙️", "Less production, more creative", "Cape claims automation cuts manual ad production by 70% and lifts ad performance by 30% through stronger creative focus. These are the company’s own figures."],
+      ["📡", "Feed-powered creative", "Live product, price, stock and location data drives the ads. A price drop swaps the ad automatically, and low stock pauses it until the refill."],
+      ["🎛️", "Creative versioning", "Four levers: tailor offers, refresh product details, adapt brand themes and localise for any market."],
+      ["📬", "Your move", "Cape.io is hiring interns for 2027. Vitaliy asked for a one-slide ASEAN go-to-market vision, sent to vitaliy.nechaev@cape.io."]
+    ] },
+  { k: "t-pink", emoji: "📱", tab: "Yinren’s Session", tag: "Part 7",
+    title: "TikTok: Mobile First Strategies",
+    intro: "Yinren (Head of Global Accounts APAC & METAP, TikTok) shared the stage with M+C Saatchi Performance. The message: design for the phone, not the TV. Figures come from the course recap of this session, and cards marked Extension go beyond what was shown.",
+    cards: [
+      ["📱", "The phone is the first screen", "TikTok reaches 75.4% of adults in Singapore, who spend 1h 39m a day on it, and has 460M+ users in Southeast Asia. Mobile first means a vertical, sound-on, thumb-scrolling feed, not a shrunk TV ad."],
+      ["😂", "Entertain first, sell second", "Hooks, humour, creators and micro-dramas beat polished ads. Organic engagement averages 2.60% on TikTok against 0.48% on Instagram. Even luxury can play: LOEWE wins with wit and personality."],
+      ["🎬", "Creators are the media", "TikTok One and Creator AI Search match brands with creators. Spark Ads boost a creator’s organic post as an ad, so it keeps the creator’s voice and social proof."],
+      ["🤖", "AI builds and buys the ads", "Smart+ automates targeting, bidding and creative selection. Symphony generates and localises videos, avatars and translations. The marketer brings the idea, the guardrails and the measurement."],
+      ["🛍️", "Watch, discover and buy in one scroll", "TikTok Shop’s GMV in Southeast Asia doubled to US$45.6B in 2025, and video and live commerce made up 32% of the region’s platform e-commerce. GMV Max automates Shop campaigns, and app promotion drives installs, in-app events and retention."],
+      ["🪝", "Extension: Hook, Hold, Action", "A simple way to brief a short video: win the first seconds with a hook, keep people with the story, then end on one clear next step."],
+      ["🪜", "Extension: tools by goal", "Fame and reach: creators plus Spark Ads. Shop sales: GMV Max. Installs and retention: app promotion. Speed and scale: Smart+ and Symphony."],
+      ["🧪", "Extension: test, then boost", "Publish several creator or brand posts, see which ones earn real engagement organically, then put paid behind the winner with Spark Ads."],
+      ["🔎", "Extension: read the numbers carefully", "The 2.60% vs 0.48% gap depends on how each platform defines engagement and which accounts are measured. Treat it as a direction, not a law."]
+    ] },
+  { k: "t-cyan", emoji: "🎯", tab: "M+C’s Session", tag: "Part 8",
+    title: "M+C Saatchi Performance: The Agency View",
+    intro: "Melissa Yik and Shiva Grover (M+C Saatchi Performance) were the only agency voices to share a stage with a platform this season. M+C sat on the side of the brand, TikTok on the side of the feed. Cards marked Extension go beyond what was shown in class.",
+    cards: [
+      ["🤝", "Two chairs, one stage", "An agency on the brand’s side and a platform on the feed’s side. Together they covered both what the brand wants and how people actually scroll."],
+      ["📲", "Mobile first is a way of thinking", "It’s not a format. The hook, the creator and the path to purchase are designed for the phone from the start."],
+      ["👜", "Luxury without the discount", "A luxury brand should use TikTok for culture and personality, like LOEWE, without slipping into discount live-selling, which the course reminded us is not luxury."],
+      ["🧭", "Extension: what the agency owns", "Turning business goals into briefs and budgets, directing the creative, and measuring results across platforms, not just inside one."],
+      ["🔬", "Extension: the creative testing loop", "Test hooks, creators and formats in small batches, keep the winners, retire the losers, then feed the learning into the next brief."],
+      ["🛡️", "Extension: guardrails for automation", "Tools like Smart+ and GMV Max do the buying. The marketer sets the goal, the limits and the measurement, and checks the output."]
     ] }
 ];
 
@@ -66,6 +121,7 @@ function show(i) {
     $("#tab" + j).setAttribute("aria-selected", i === j);
   });
   history.replaceState(null, "", "#t" + (i + 1));
+  $("#tab" + i).scrollIntoView({ inline: "center", block: "nearest" });
   scrollTo({ top: 0 });
 }
 const mount = (g, id) => { $("#g" + g).insertAdjacentHTML("beforeend", `<div id="${id}"></div>`); return $("#" + id); };
@@ -241,6 +297,97 @@ quiz(mount(3, "g3c"), { name: "Claude Setup", label: "Question", end: "Skills, P
     { q: "You want the Brief Builder to run every day at a set time without you opening Claude. What do you set up?", a: 2, o: ["A longer prompt", "A new Skill", "A scheduled task"], w: "A scheduled task, like Marketing Brief Builder running daily, starts the work for you." },
     { q: "You email a brief to your inbox and want Claude to pick it up and respond. What is this called in the session?", a: 1, o: ["Prompt injection", "The email trigger", "A fork"], w: "The email trigger starts the Brief Builder from the email’s contents." },
     { q: "Creative Score rated the Instagram story options. What was the human’s job?", a: 2, o: ["Nothing, the AI decides", "Only to post the result", "Judge the results, approve and decide what ships"], w: "Agents prepare and critique. You stay the decision maker." }
+  ] });
+
+/* ---------- Session 5 (LinkedIn): Rule Matcher + AI Visibility ---------- */
+const RL = ["Indecision is the enemy", "Sell buyability", "Reach hidden buyers", "Customers sell for you"];
+quiz(mount(4, "g4a"), { name: "Rule Matcher", label: "Clue", end: "Fear of messing up, buyability, hidden buyers and peer voices: four rules for group buying.", cols: "sm:grid-cols-2",
+  items: [
+    ["40% of deals get stuck because the buyer group cannot agree", 0, "Fear of messing up is bigger than fear of missing out."],
+    ["The top decision driver (34%) was feeling able to defend the decision if it went wrong", 1, "3 of the top 5 drivers are group dynamics, not price or features."],
+    ["Vendors known by the whole buyer group are 20x more likely to be bought", 2, "Being known by a few experts is not enough."],
+    ["Once vendors are shortlisted, previous success counts 4x and heavy recommendation 3x", 3, "Peer voices decide who gets bought."],
+    ["Only 4% of purchases went to vendors known by just a few decision makers", 2, "The hidden buyers matter."],
+    ["Making the decision feel easy to defend matters more than adding one more feature", 1, "Sell buyability, not capability."]
+  ].map(([q, a, w]) => ({ q, a, w, o: RL })) });
+quiz(mount(4, "g4b"), { name: "AI Visibility", label: "Question", end: "Be useful, structured and human, and let paid amplify what already works.", cols: "",
+  items: [
+    { q: "Which type of LinkedIn content do AI search tools cite most?", a: 1, o: ["Company Page updates", "Long-form articles", "Event Ads"], w: "Long-form articles lead on Google AI Mode, ChatGPT Search and Perplexity, with about 6.5x the citations of a standard post." },
+    { q: "Who writes most of the LinkedIn content that AI cites?", a: 0, o: ["Individual creators (about 75%)", "Company Pages (about 75%)", "LinkedIn’s own staff only"], w: "People beat pages, and 35% of citations came from members with under 10K followers." },
+    { q: "What article length does the deck recommend?", a: 2, o: ["100–200 words", "5,000+ words", "800–1200 words"], w: "Aim for 800–1200 words for articles and 200–300 words for posts." },
+    { q: "What does paid amplification do for AI visibility?", a: 1, o: ["It buys citations directly", "It powers the loop of engagement, indexing and recommendation", "Nothing at all"], w: "Paid doesn’t buy citations. It feeds the loop that earns them." },
+    { q: "Which voices should a brand activate?", a: 0, o: ["Executives, employees, influencers, analysts and journalists with 3K+ followers", "Only the CEO", "Anonymous accounts"], w: "Aim for real voices and about 10+ quality comments per post." }
+  ] });
+
+/* ---------- Session 6 (Cape.io): Feed Reacts + Cape & Career ---------- */
+seqGame(mount(5, "g5a"), {
+  name: "Feed Reacts: Live Creative",
+  prompt: "Put the events of a feed-powered campaign in order, from connecting the data to pausing the ad.",
+  win: "🎉 Perfect! The feed drives the creative, so nobody edits the ads by hand.",
+  hint: "Hint: the price change comes on day 4 and the low stock on day 12.",
+  shuffled: [3, 5, 1, 4, 0, 2],
+  ST: [
+    ["🔌", "Connect the feed", "Products, price, image, stock"],
+    ["🚀", "Campaign goes live", "Generated and published to Meta"],
+    ["🏷️", "Feed update detected", "Price drops from €149 to €119"],
+    ["🔄", "Ad is replaced", "New price shows, no manual edit"],
+    ["📉", "Stock hits the floor", "Only 20 items left"],
+    ["⏸️", "Ad goes on hold", "Paused until stock is refilled"]
+  ]
+});
+quiz(mount(5, "g5b"), { name: "Cape & Career", label: "Question", end: "Slow cash cycles, thin competition and a strong network: Vitaliy’s three career lessons.", cols: "",
+  items: [
+    { q: "In Vitaliy’s example, how long did it take to go from first contact to cash?", a: 1, o: ["About 3 months", "About a year", "About 5 years"], w: "First contact in Jun 2027, payment in Jun 2028." },
+    { q: "Which asset follows you from job to job?", a: 1, o: ["Your job title", "Your network", "Your first salary"], w: "Your network is the only asset that travels with you." },
+    { q: "Where should you aim, according to the deck?", a: 0, o: ["Where competition is thin", "Where the crowd already is", "Wherever your friends are"], w: "Go where competition is thin, not where the crowd already is." },
+    { q: "Which of these is NOT one of the four creative versioning levers?", a: 2, o: ["Tailor your offers", "Localise for any market", "Replace the media buyer"], w: "The four levers are offers, product details, brand themes and localisation." },
+    { q: "By how much does Cape claim automation cuts manual ad production work?", a: 1, o: ["10%", "70%", "95%"], w: "Cape’s deck says -70% manual work and +30% ad performance. Those are the company’s own numbers." }
+  ] });
+
+/* ---------- Session 7 (TikTok): Which Tool? + Numbers that Stuck ---------- */
+const TT = ["TikTok One", "Spark Ads", "Smart+", "Symphony", "GMV Max", "App promotion"];
+quiz(mount(6, "g6a"), { name: "Which TikTok Tool?", label: "Job", end: "Match the job to the tool: creators, boosting, automation, creative, Shop and apps.", cols: "sm:grid-cols-2 lg:grid-cols-3",
+  items: [
+    ["Matches brands with creators, alongside Creator AI Search", 0, "TikTok One is the creator marketplace."],
+    ["Boosts a creator’s organic post as an ad, keeping their voice and social proof", 1, "Spark Ads turn an organic post into an ad."],
+    ["Automates targeting, bidding and creative selection", 2, "Smart+ runs the buying."],
+    ["Generates and localises videos, avatars and translations", 3, "Symphony is the creative generator."],
+    ["Automates TikTok Shop campaigns", 4, "GMV Max works on Shop sales."],
+    ["Drives installs, in-app events and retention for mobile-first businesses", 5, "App promotion campaigns are built for apps."]
+  ].map(([q, a, w]) => ({ q, a, w, o: TT })) });
+quiz(mount(6, "g6b"), { name: "Numbers that Stuck", label: "Question", end: "Phone first, entertainment first, shop in the same scroll.", cols: "",
+  items: [
+    { q: "What share of Singapore adults does TikTok reach?", a: 1, o: ["45.7%", "75.4%", "95.0%"], w: "TikTok reaches 75.4% of adults in Singapore, who spend 1h 39m a day on it." },
+    { q: "How does organic engagement on TikTok compare with Instagram?", a: 0, o: ["2.60% vs 0.48%", "0.48% vs 2.60%", "They’re about equal"], w: "TikTok averages 2.60% against 0.48% on Instagram." },
+    { q: "What did TikTok Shop’s GMV in Southeast Asia reach in 2025?", a: 1, o: ["US$4.6B", "US$45.6B", "US$456B"], w: "It doubled to US$45.6B." },
+    { q: "What does ‘mobile first’ mean here?", a: 2, o: ["Shrinking a TV ad to fit a phone", "Building a mobile website only", "Designing for a vertical, sound-on, thumb-scrolling feed"], w: "Mobile first is a way of thinking, not a smaller TV ad." },
+    { q: "Which luxury brand was the example of winning on TikTok with wit and personality?", a: 0, o: ["LOEWE", "A discount live-seller", "None, luxury can’t work there"], w: "LOEWE wins with personality, not polish." }
+  ] });
+
+/* ---------- Session 8 (M+C): Brief Builder + Agency or Platform ---------- */
+seqGame(mount(7, "g7a"), {
+  name: "Mobile-First Brief Builder",
+  prompt: "Put the steps of a mobile-first campaign in order, from the first idea to scaling.",
+  win: "🎉 Perfect! Design for the phone first, then boost and automate what already works.",
+  hint: "Hint: you can’t boost a post that doesn’t exist yet, and automation comes last.",
+  shuffled: [4, 2, 5, 0, 3, 1],
+  ST: [
+    ["📱", "Start with the phone moment", "Vertical, sound-on, thumb-scroll"],
+    ["🪝", "Write the hook", "Win the first seconds"],
+    ["🧑‍🎤", "Pick the creator", "A voice the audience trusts"],
+    ["🔥", "Boost the winner", "Spark Ads on the best organic post"],
+    ["🛒", "Shorten the path to purchase", "Shop or app in the same scroll"],
+    ["🤖", "Automate with guardrails", "Smart+ or GMV Max, and you measure"]
+  ]
+});
+const AP = ["Agency side", "Platform side", "Both together"];
+quiz(mount(7, "g7b"), { name: "Agency or Platform?", label: "Scenario", end: "The agency speaks for the brand and the platform for the feed. Mobile first needs both.", cols: "sm:grid-cols-3",
+  items: [
+    { q: "Knows the brand’s goals, budget and sales targets", a: 0, o: AP, w: "M+C sat on the side of the brand." },
+    { q: "Knows how people actually behave in the feed", a: 1, o: AP, w: "TikTok sat on the side of the feed." },
+    { q: "Designs the hook, the creator and the path to purchase for the phone", a: 2, o: AP, w: "Mobile first is a way of thinking that needs both views." },
+    { q: "Builds the automation tools like Smart+, Symphony and GMV Max", a: 1, o: AP, w: "The platform ships the tools. The marketer sets the guardrails." },
+    { q: "A luxury brand joins TikTok. What’s the smart move?", a: 1, o: ["Run discount live-selling to lift sales", "Use culture, wit and personality, like LOEWE", "Copy the TV ad onto the app"], w: "Luxury uses TikTok for culture and personality. Discount live-selling is not luxury." }
   ] });
 
 show(Math.min(S.length - 1, Math.max(0, (parseInt(location.hash.slice(2)) || 1) - 1)));
